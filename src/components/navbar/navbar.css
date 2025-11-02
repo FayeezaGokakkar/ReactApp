@@ -1,0 +1,44 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.navbar{
+    height: 120px;
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    width: 98%;
+    margin: auto;
+}
+
+.logo{
+    width: 150px;
+    height: 60px;
+    margin-left: 50px;
+    margin-top: 10px;
+    
+    /* background-color: aliceblue; */
+}
+.menu {
+    width: 600px;
+    margin-top: 90px;
+    /* background-color: blue; */
+}
+
+.menu ul{
+    display: flex;
+    justify-content: space-evenly;
+    margin-right: 100px;
+    /* background-color: antiquewhite; */
+    list-style: none;
+    font-size: 20px;
+    font-weight: 500;
+}
+a{
+    text-decoration: none;
+    color: white;
+    
+}

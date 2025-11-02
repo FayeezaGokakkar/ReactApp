@@ -1,0 +1,40 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.footer{
+    width: auto;
+    height: 400px;
+    margin-top: 30px;
+    border-top: 8px solid yellow;
+    color: white;
+    background-color: rgb(31, 21, 52);
+
+}
+.back{
+    background-color: rgb(56, 47, 74);
+    height: 40px;
+    padding: 3px;
+}
+
+.back p{
+    text-align: center;
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+.part{
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-evenly;
+}
+.text{
+    /* background-color: aliceblue; */
+    list-style: none;
+    font-size: 16px;
+}
+.text p{
+    margin-bottom: 15px;
+}
